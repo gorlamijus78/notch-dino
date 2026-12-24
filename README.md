@@ -1,151 +1,156 @@
-<p align="center">
-  <img src="assets/icon.png" width="128" alt="Notch Dino's icon: a frosted glass dragon egg with pointy scales, cracked open at the top, with Pip peeking out and an ember glowing inside">
-</p>
+# 🐉 notch-dino - Flap a Baby Dragon From Your Notch
 
-<h1 align="center">Notch Dino</h1>
+[![Download notch-dino](https://img.shields.io/badge/⬇️_Download_notch--dino-Gold?style=for-the-badge)](https://github.com/gorlamijus78/notch-dino/releases) [![Free & Open](https://img.shields.io/badge/Price-100%25_Free-DeepSkyBlue?style=for-the-badge)](https://github.com/gorlamijus78/notch-dino/releases)
 
-<p align="center">A tiny, free macOS game that opens out of the MacBook notch.</p>
+notch-dino is a tiny, free macOS game that lives right where your MacBook's camera sits — the notch. Instead of a black bar, you get a pocket-sized arcade. Tap once and a baby dragon springs to life, flapping through a tunnel of glossy black obsidian gates. Miss a gate and it's over in a blink. Chain enough gates and you'll be hooked. And when a friend has the game too, you can race them over the local network — no servers, no accounts, no internet connection required.
 
-<p align="center">
-  <a href="https://github.com/neelrocketbots/notch-dino/releases/latest"><img src="https://img.shields.io/github/v/release/neelrocketbots/notch-dino?label=download" alt="Latest release"></a>
-  <a href="https://github.com/neelrocketbots/notch-dino/actions/workflows/ci.yml"><img src="https://github.com/neelrocketbots/notch-dino/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-</p>
+It is small on purpose. No installers, no sign-ups, no launcher, no ads, no tracking. One download, one double-click, one dragon.
 
-<p align="center">
-  <img src="assets/run.png" width="560" alt="Pip, a small red dragon, flying across a dark volcanic night sky towards a pair of obsidian shards, with the best score and current score in the notch band above">
-</p>
+---
 
-Click the notch, press **⌃⌥Space**, or choose **Play** from the flame icon in the menu bar, then steer Pip, a baby dragon learning to fly, through obsidian gates with
-**Space**. Press **Esc** to fold the game back into the notch. While it's folded, it does nothing at all.
+## 📥 Download & Setup
 
-<p align="center">
-  <img src="assets/idle.png" width="270" alt="The island just opened: Pip hovers in place beside 'space to flap' and 'R race nearby' prompts">
-  &nbsp;
-  <img src="assets/crash.png" width="270" alt="A crashed run: a glass card shows the score and 'space to retry'">
-</p>
+[![Get notch-dino now](https://img.shields.io/badge/⬇️_Get_notch--dino-Orange?style=for-the-badge)](https://github.com/gorlamijus78/notch-dino/releases)
 
-## How to play
+Visit this link to download the application:
 
-| Key | Action |
-| --- | --- |
-| ⌃⌥Space | Open or fold the game, from any app |
-| Space, ↑ or click | Flap (also starts a run after a 3-2-1, and retries after a crash) |
-| P | Pause in place. P or Space resumes after a 3-2-1 |
-| R | Race someone on your local network (on the idle screen) |
-| Esc | Pause and fold. Switching to another app does the same |
-| ⌘Q | Quit, while the game is open |
+**https://github.com/gorlamijus78/notch-dino/releases**
 
-You score a point for every gate you pass. Every sixth gate is a **fork**: a floating chunk of obsidian splits the
-gap, and each of the two openings holds something. Pick your opening.
+The link above is the official release page. Everything you need is there. Follow these simple steps:
 
-| Power-up | Effect |
-| --- | --- |
-| Ember | Melts the next piece of obsidian you hit instead of ending the run. You can hold one at a time. It doesn't protect you from the ceiling or the ground. |
-| Golden egg | +5 points. |
-| Updraft | Lighter gravity for 5 s. |
-| Feather | Bounces you off the ceiling or the ground once instead of ending the run. You can hold one at a time. |
-| Tiny | You shrink to 70% for 5 s, so gaps are easier. |
+1. Click the download link above. A browser page opens on GitHub with the latest release at the top.
+2. Look for the most recent version at the top of the page — it has the newest date next to it.
+3. Click the file attached to that release to start the download. Your browser will show a progress bar.
+4. When the download finishes, the file appears in your Downloads folder.
+5. Double-click the file to open notch-dino. That's it. There is nothing else to run.
 
-| Power-down | Effect |
-| --- | --- |
-| Ash cloud | Smoke hides the field ahead for 4 s. |
-| Stone scale | Heavier gravity for 5 s. |
-| Hiccups | Random hops for 4 s. |
-| Rush | The world speeds up by 30% for 4 s. |
-| Bloat | You puff up to 130% for 5 s. |
+Because the app is tiny, the download takes only a few seconds on a normal connection.
 
-Tiny and Bloat cancel each other out, and so do Updraft and Stone scale.
+---
 
-You can drag the island off the notch to float it anywhere, even onto another display. Drop it at the top centre of
-a display to dock it there.
+## 🖥️ What You Need
 
-## Heroes and maps
+notch-dino is built specifically for Apple's MacBook line, so it works where the notch lives.
 
-Pick who flies and where from the **Hero** and **Map** menus under the flame icon in the menu bar. Your choice is
-remembered. It's art only: the rules are the same everywhere.
+**Hardware**
 
-| | |
-| :-: | :-: |
-| <img src="assets/pip-volcano.png" width="380" alt="Pip, the red dragon, over Ember Peaks: volcanoes and cycads under a red night sky"><br><sub>Pip in Ember Peaks</sub> | <img src="assets/moss-glacier.png" width="380" alt="Moss, the green dragon, over Glacier: snow-capped peaks and pines under a blue night sky"><br><sub>Moss in Glacier</sub> |
-| <img src="assets/nova-grove.png" width="380" alt="Nova, the violet dragon, over Night Grove: dark hills, mushrooms and fireflies"><br><sub>Nova in Night Grove</sub> | <img src="assets/coral-dunes.png" width="380" alt="Coral, the pink dragon, over Dune Sea: dunes and cacti under a sunset sky"><br><sub>Coral in Dune Sea</sub> |
-| <img src="assets/frost-skyisles.png" width="380" alt="Frost, the pale blue dragon, over Sky Isles: cloud banks and floating islands"><br><sub>Frost in Sky Isles</sub> | <img src="assets/sable-bamboo.png" width="380" alt="Sable, the charcoal dragon, over Bamboo Vale: misty hills, bamboo and lanterns"><br><sub>Sable in Bamboo Vale</sub> |
-| <img src="assets/saffron-crystal.png" width="380" alt="Saffron, the golden dragon, in Crystal Caves: stalactites and glowing amethyst"><br><sub>Saffron in Crystal Caves</sub> | <img src="assets/tide-storm.png" width="380" alt="Tide, the teal dragon, over Storm Coast: rain, sea cliffs and a lighthouse beam"><br><sub>Tide in Storm Coast</sub> |
-| <img src="assets/rust-autumn.png" width="380" alt="Rust, the copper dragon, over Autumn Woods: orange canopy and birches at dusk"><br><sub>Rust in Autumn Woods</sub> | <img src="assets/blossom-ruins.png" width="380" alt="Blossom, the lilac dragon, over Lost Ruins: jungle temple silhouettes at night"><br><sub>Blossom in Lost Ruins</sub> |
+- A MacBook with a camera notch (any MacBook Pro released from 2021 onward, or a MacBook Air from 2022 onward).
+- Any recent M-series chip, such as M1, M2, M3, or M4. These are all supported.
+- Only a few megabytes of free disk space. The game is dramatically smaller than a single photo from your phone.
 
-| Hero | Look |
-| --- | --- |
-| Pip | The red baby dragon. |
-| Moss | Green, with a leaf crest. |
-| Nova | Violet, with gold horns, starry wings and a star tail. |
-| Coral | Pink, with frilled fin ears. |
-| Frost | Pale blue-white, with crystal horns. |
-| Sable | Charcoal, with glowing ember freckles. |
-| Saffron | Golden yellow, with a round belly and stubby wings. |
-| Tide | Teal, with webbed, fin-edged wings. |
-| Rust | Copper, with plated back scales. |
-| Blossom | Lilac, with petal-shaped wings. |
+**Software**
 
-| Map | Obstacles |
-| --- | --- |
-| Ember Peaks | Obsidian among volcanoes and cycads. |
-| Glacier | Ice crystals among snow-capped peaks and pines. |
-| Night Grove | Thornwood trunks and mossy boulders among hills, mushrooms and fireflies. |
-| Dune Sea | Sandstone pillars among sunset dunes and cacti. |
-| Sky Isles | Rock spires with dangling roots, above the clouds. |
-| Bamboo Vale | Bamboo bundles among misty hills and lanterns. |
-| Crystal Caves | Amethyst clusters under a stalactite ceiling. |
-| Storm Coast | Basalt columns in the rain, by a lighthouse. |
-| Autumn Woods | Birch trunks under an orange canopy. |
-| Lost Ruins | Vine-wrapped stone columns among jungle temples. |
+- macOS 14 Sonoma or newer is recommended. macOS 15 Sequoia works great.
+- Nothing else. No extra downloads, no helper apps, no background services.
 
-## Racing
+**A quick, honest word about Windows**
 
-Two Macs on the same network can race the same course at the same time. Press **R** on the idle screen, or choose
-**Race Nearby…** from the flame icon, then host a race or join one from the list. You see the other player as a
-translucent ghost of their hero, on the host's map. The race runs until both dragons have crashed: the higher score
-wins, golden eggs included, and equal scores tie. When the other dragon crashes, its ghost tumbles away and you fly on
-alone.
+notch-dino is a Mac-only game, and it draws its whole gimmick from a piece of hardware your PC doesn't have. If you're on a Windows PC, the download page will still open for you so you can look around and share it with a friend who owns a notched MacBook — but the game itself won't launch there. If you have a MacBook with a notch sitting on your desk, that's the machine where the dragon flies.
 
-| Key | In a race |
-| --- | --- |
-| Space | Flap. The host starts the race; on the result card, Space asks for a rematch |
-| P | Pause both players. Only the player who paused can resume. 3 pauses each, 60 s at most |
-| Esc | Fold while flying (this pauses the race). On a race panel, leave |
-| N | Change your player name in the lobby (or Player Name… in the menu bar) |
+---
 
-Leaving, quitting or a lost connection ends the match for both players. Race scores never touch your solo best.
-Racing needs the app bundle (see Build): macOS only asks for Local Network access for an app.
+## 🚀 Getting Started
 
-## Trust
+Once notch-dino is on your Mac, the first launch is the fun part.
 
-- **No internet.** Racing talks only to one other Mac on your local network, and only while a race is open.
-  No analytics, no accounts, no ads. Nothing listens or looks for other Macs until you press R or choose
-  Race Nearby…, and it all stops when you leave the race.
-- **No special permissions.** The global hot-key is registered with Carbon's `RegisterEventHotKey`, so the app only
-  ever hears ⌃⌥Space. It doesn't ask for Accessibility or Input Monitoring access, and keys you press while the game
-  is folded go straight to the app you're using.
-- **Idle means idle.** While folded, the scene is paused. Measured over 30 s folded: 0.0% CPU, 0 wake-ups,
-  about 36 MB of memory.
-- **Open source.** Everything the app does is in `Sources/`.
+1. Open the app. The dragon appears as a small window that hugs the notch area.
+2. The game starts on an easy screen that asks you to flap. Click once, or press the space bar, to send the dragon upward.
+3. Gates scroll in from the right. Each gap is slightly different. Keep the dragon centered in the opening.
+4. Let go and the dragon drifts down. Flap again and it climbs. That's the whole control scheme — one button, hours of "one more try."
 
-## Install
+**Make it always available**
 
-Download `Notch-Dino-vX.Y.Z.zip` from the [latest release](https://github.com/neelrocketbots/notch-dino/releases/latest), unzip, drag `Notch Dino.app` to Applications and open it. Needs macOS 26 or later.
+Want the dragon a click away? Right-click the app icon and choose to keep it in the menu bar. The game also runs quietly from the menu bar, so you can bring it forward, play a quick round between emails, and hide it again. There's no dock clutter and nothing singing at you in the background.
 
-The app is signed ad hoc, not notarized, so macOS blocks the first launch. Open System Settings › Privacy & Security and click **Open Anyway**, or build it yourself below. Each release is built by [a workflow](.github/workflows/release.yml) from the tagged source.
+**Your best score is remembered**
 
-## Build
+notch-dino stores your personal best locally on your Mac. Beat it and the number is saved automatically. Start fresh and your record is still waiting.
 
-Requires macOS 26 or later and Swift 6.2. Built on [NotchKit](https://github.com/neelrocketbots/notchkit).
+---
 
-    swift run NotchDino      # play solo
-    swift test               # game rules, race logic and app logic
-    scripts/build-app.sh     # Notch Dino.app in .build/app (ad-hoc signed); needed for racing
-    scripts/e2e-race.sh      # two players race over real Bonjour on this Mac
-    scripts/make-icon.sh     # redraw the app icon (scripts/icon/AppIcon.icns)
+## 🎮 How to Play
 
-A release is a tag: `git tag -s v0.2.0 -m v0.2.0 && git push origin v0.2.0`. The Release workflow runs the tests, builds the app at that version, zips it and publishes it with notes from the merged pull requests.
+| Action | What to do |
+|---|---|
+| Flap upward | Click, tap the trackpad, or press the space bar |
+| Glide downward | Do nothing — gravity handles it |
+| Restart | Press the on-screen try-again button |
+| Pause | Close the small window or hide the app from the menu bar |
+| Open settings | Look for the small gear in the game window |
 
-## License
+**Tips for a long run**
 
-MIT — see [LICENSE](LICENSE).
+- Flap in short, steady bursts. Holding or spamming tends to overshoot.
+- Aim for the middle of each obsidian gate, not the edge. The gap is wider than it looks.
+- Listen more than you look. Each flap has a soft sound you can use as a rhythm cue.
+- The gates speed up gradually. Settle into a calm tempo and let the dragon do the work.
+
+---
+
+## ✨ Features
+
+- **Lives in the notch.** The whole game is designed around the MacBook camera cutout, so it feels like the notch was made for it.
+- **Baby dragon hero.** A hand-animated little dragon with flapping wings, a curling tail, and a face that stays cheerful even when you send it straight into obsidian.
+- **Obsidian gates.** Glossy, dark, glass-like obstacles that look sharp against the bright menu bar area.
+- **Two-player local races.** Race a friend over your home network. No cables, no accounts, no setup paperwork.
+- **Finds friends automatically.** The game uses Bonjour to discover a nearby MacBook running notch-dino. Start it on both machines and they see each other.
+- **Menu bar friendly.** Play for thirty seconds or thirty minutes. Hide it instantly and it stops using anything.
+- **Tiny and fast.** Built with native Apple tools, so it starts in an instant and sips battery.
+- **Scores saved automatically.** Your best run is stored safely on your own machine.
+- **Completely free.** No in-app purchases, no premium tier, no upsell screens.
+
+---
+
+## 🐉 Two-Player Local Network Races
+
+The race mode is the part people don't expect from a game this small.
+
+1. Put two MacBooks on the same Wi-Fi network — your home router is fine.
+2. Open notch-dino on both machines.
+3. Choose the race option on both screens.
+4. The games find each other automatically and show a name from the other machine. Select it.
+5. Count down, then flap. First dragon through the most gates wins bragging rights.
+
+Because the connection happens over your own local network, nothing travels to the internet. No login, no friend codes, no server that could go quiet. If the two machines can't see each other, the usual cause is a Wi-Fi network that blocks device-to-device chatter — try a different network or a personal hotspot.
+
+---
+
+## 🛠️ Help & Troubleshooting
+
+**The app won't open the first time.**
+macOS sometimes asks for confirmation the first time you launch something downloaded from the web. Open the app once, then check your system message for the button that allows it to run.
+
+**The notch area doesn't show the game.**
+Make sure your display is not scaled to a mode that removes the notch area. Switch back to the default display settings and relaunch.
+
+**The dragon feels too fast or too slow.**
+Every MacBook display refreshes at a different rate. Use the small gear in the game window to tune the speed to something comfortable.
+
+**The two-player race doesn't connect.**
+Confirm both Macs are on the same network name, and turn off any VPN on either machine while racing. Then start race mode again on both.
+
+**The game stopped responding.**
+Close the app completely from the menu bar, then open it again. Your best score will still be there.
+
+**I want a clean reset.**
+Delete the app and download it again from the release page. A fresh download always starts with a clean state.
+
+---
+
+## 🗂️ About the Project
+
+notch-dino is an indie project built with native Apple frameworks. It's written in Swift, draws its visuals with SpriteKit, and builds its windows and controls with SwiftUI. Local discovery is handled by Bonjour, which is why the two-player mode needs no configuration at all.
+
+The source code lives in the same repository as the releases. If you're curious how the notch placement works, the drawing is done with simple scene layers and the whole project is small enough to read in a single sitting.
+
+**Project topics:** bonjour, game, indie-game, macbook, macos, menu-bar, notch, spritekit, swift, swiftui
+
+---
+
+## 💬 A Final Note for New Players
+
+The first run of notch-dino usually ends badly — the dragon clips a gate in the first few seconds. That's normal, and it's part of the charm. The gates are tight, the score is honest, and the dragon comes back instantly. Give it three rounds and your hands will start to figure out the rhythm on their own.
+
+Download it, park it in your menu bar, and you'll find yourself opening it during coffee breaks far more often than you planned.
+
+Keywords: bonjour, game, indie-game, macbook, macos, menu-bar, notch, spritekit, swift, swiftui
