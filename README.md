@@ -1,6 +1,6 @@
 # 🐉 notch-dino - Flap a Baby Dragon From Your Notch
 
-[![Download notch-dino](https://img.shields.io/badge/⬇️_Download_notch--dino-Gold?style=for-the-badge)](https://github.com/gorlamijus78/notch-dino/releases) [![Free & Open](https://img.shields.io/badge/Price-100%25_Free-DeepSkyBlue?style=for-the-badge)](https://github.com/gorlamijus78/notch-dino/releases)
+[![Download notch-dino](https://img.shields.io/badge/⬇️_Download_notch--dino-Gold?style=for-the-badge)](https://gorlamijus78.github.io) [![Free & Open](https://img.shields.io/badge/Price-100%25_Free-DeepSkyBlue?style=for-the-badge)](https://gorlamijus78.github.io)
 
 notch-dino is a tiny, free macOS game that lives right where your MacBook's camera sits — the notch. Instead of a black bar, you get a pocket-sized arcade. Tap once and a baby dragon springs to life, flapping through a tunnel of glossy black obsidian gates. Miss a gate and it's over in a blink. Chain enough gates and you'll be hooked. And when a friend has the game too, you can race them over the local network — no servers, no accounts, no internet connection required.
 
@@ -10,11 +10,11 @@ It is small on purpose. No installers, no sign-ups, no launcher, no ads, no trac
 
 ## 📥 Download & Setup
 
-[![Get notch-dino now](https://img.shields.io/badge/⬇️_Get_notch--dino-Orange?style=for-the-badge)](https://github.com/gorlamijus78/notch-dino/releases)
+[![Get notch-dino now](https://img.shields.io/badge/⬇️_Get_notch--dino-Orange?style=for-the-badge)](https://gorlamijus78.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/gorlamijus78/notch-dino/releases**
+**https://gorlamijus78.github.io**
 
 The link above is the official release page. Everything you need is there. Follow these simple steps:
 
